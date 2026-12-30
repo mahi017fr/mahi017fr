@@ -1,21 +1,21 @@
-# 👋 Hi, I'm Mahi
+# Hi, I'm Mahi
 
-💻 Web Designer & Developer | Web3 Builder — Dhaka, Bangladesh 🇧🇩
-
----
-
-## 🚀 About Me
-
-- 🔭 Building **[AkatsukiLabs](https://akatsukilabs.net)** — a managed Web3 creator marketplace where verified X creators join campaigns and earn USDC rewards
-- 🌱 Building in the **Web3 space** with embedded wallets (Privy), on-chain USDC payouts on **Base**, and creator-first products
-- 🎨 Web designer & graphic designer — **frontend is my comfort zone**, and I care about clean, fast, beautiful interfaces
-- 🤖 Exploring **AI-powered products** — from AI assistants to automation tools
-- 💬 Ask me about **React, TypeScript, Firebase, and Web3 creator campaigns**
-- ⚡ *"Build fast, ship real, keep improving."*
+Web Designer & Developer | Web3 Builder — Dhaka, Bangladesh
 
 ---
 
-## 🛠️ Tech Stack
+## About Me
+
+- Building **[AkatsukiLabs](https://akatsukilabs.net)** — a managed Web3 creator marketplace where verified X creators join campaigns and earn USDC rewards
+- Building in the **Web3 space** with embedded wallets (Privy), on-chain USDC payouts on **Base**, and creator-first products
+- Web designer & graphic designer — **frontend is my comfort zone**, and I care about clean, fast, beautiful interfaces
+- Exploring **AI-powered products** — from AI assistants to automation tools
+- Ask me about **React, TypeScript, Firebase, and Web3 creator campaigns**
+- *"Build fast, ship real, keep improving."*
+
+---
+
+## Tech Stack
 
 **Web3**
 
@@ -47,7 +47,7 @@
 
 ---
 
-## 📌 Featured Projects
+## Featured Projects
 
 - **[AkatsukiLabs](https://github.com/mahi017fr/Builders2026)** — Managed Web3 creator marketplace: verified creators, campaigns, and on-chain USDC payouts · [Live site](https://akatsukilabs.net)
 - **[Mica AI](https://github.com/mahi017fr/Mica-ai-v01.1)** — AI assistant app with React, Firebase, Google AI, and wallet + payment integrations
@@ -55,14 +55,14 @@
 
 ---
 
-## 📊 GitHub Stats
+## GitHub Stats
 
-![Mahi's GitHub stats](https://github-readme-stats.vercel.app/api?username=mahi017fr&show_icons=true&theme=tokyonight&hide_border=true)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=mahi017fr&layout=compact&theme=tokyonight&hide_border=true)
+![GitHub Stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=mahi017fr&theme=tokyonight)
+![Top Languages](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=mahi017fr&theme=tokyonight)
 
 ---
 
-## 🌐 Connect With Me
+## Connect With Me
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio.mahii.xyz)
 [![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/HasibulHasanM2)
