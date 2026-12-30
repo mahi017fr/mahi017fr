@@ -4,7 +4,7 @@ Web Designer & Developer | Web3 Builder, Dhaka, Bangladesh
 
 ## About Me
 
-- Building **[AkatsukiLabs](https://akatsukilabs.net)**, a managed Web3 creator marketplace where verified X creators join campaigns and earn USDC rewards.
+- Building a managed Web3 creator marketplace where verified X creators join campaigns and earn USDC rewards.
 - Building in the **Web3 space** with embedded wallets (Privy), on-chain USDC payouts on **Base**, and creator-first products.
 - Web designer and graphic designer. **Frontend is my comfort zone**, and I care about clean, fast, beautiful interfaces.
 - Exploring **AI-powered products**, from AI assistants to automation tools.
@@ -43,9 +43,9 @@ Web Designer & Developer | Web3 Builder, Dhaka, Bangladesh
 
 ## Featured Projects
 
-- **[AkatsukiLabs](https://github.com/mahi017fr/Builders2026)**: Managed Web3 creator marketplace with verified creators, campaigns, and on-chain USDC payouts. [Live site](https://akatsukilabs.net)
 - **[Mica AI](https://github.com/mahi017fr/Mica-ai-v01.1)**: AI assistant app with React, Firebase, Google AI, and wallet and payment integrations.
 - **[RialoHUB](https://github.com/mahi017fr/RialoHUB)**: Community hub built for the Rialo ecosystem.
+- **[MAHIX NFT Marketplace](https://github.com/mahi017fr/MAHIX-NFT-MARKETPLACE-TESTNET)**: NFT marketplace built on testnet with TypeScript.
 
 ## GitHub Stats
 
@@ -56,5 +56,4 @@ Web Designer & Developer | Web3 Builder, Dhaka, Bangladesh
 
 [![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/HasibulHasanM2)
 [![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/Hasibulhasanmahi)
-[![AkatsukiLabs](https://img.shields.io/badge/AkatsukiLabs-6C5CE7?style=for-the-badge&logoColor=white)](https://akatsukilabs.net)
 [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mahi017fr)
