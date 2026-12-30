@@ -43,9 +43,9 @@ Web Designer & Developer | Web3 Builder, Dhaka, Bangladesh
 
 ## Featured Projects
 
+- **[AkatsukiLabs](https://github.com/mahi017fr/Builders2026)**: Managed Web3 creator marketplace with verified creators, campaigns, and on-chain USDC payouts. [Live site](https://akatsukilabs.net)
 - **[Mica AI](https://github.com/mahi017fr/Mica-ai-v01.1)**: AI assistant app with React, Firebase, Google AI, and wallet and payment integrations.
 - **[RialoHUB](https://github.com/mahi017fr/RialoHUB)**: Community hub built for the Rialo ecosystem.
-- **[MAHIX NFT Marketplace](https://github.com/mahi017fr/MAHIX-NFT-MARKETPLACE-TESTNET)**: NFT marketplace built on testnet with TypeScript.
 
 ## GitHub Stats
 
