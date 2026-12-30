@@ -1,19 +1,15 @@
 # Hi, I'm Mahi
 
-Web Designer & Developer | Web3 Builder — Dhaka, Bangladesh
-
----
+Web Designer & Developer | Web3 Builder, Dhaka, Bangladesh
 
 ## About Me
 
-- Building **[AkatsukiLabs](https://akatsukilabs.net)** — a managed Web3 creator marketplace where verified X creators join campaigns and earn USDC rewards
-- Building in the **Web3 space** with embedded wallets (Privy), on-chain USDC payouts on **Base**, and creator-first products
-- Web designer & graphic designer — **frontend is my comfort zone**, and I care about clean, fast, beautiful interfaces
-- Exploring **AI-powered products** — from AI assistants to automation tools
-- Ask me about **React, TypeScript, Firebase, and Web3 creator campaigns**
+- Building **[AkatsukiLabs](https://akatsukilabs.net)**, a managed Web3 creator marketplace where verified X creators join campaigns and earn USDC rewards.
+- Building in the **Web3 space** with embedded wallets (Privy), on-chain USDC payouts on **Base**, and creator-first products.
+- Web designer and graphic designer. **Frontend is my comfort zone**, and I care about clean, fast, beautiful interfaces.
+- Exploring **AI-powered products**, from AI assistants to automation tools.
+- Ask me about **React, TypeScript, Firebase, and Web3 creator campaigns**.
 - *"Build fast, ship real, keep improving."*
-
----
 
 ## Tech Stack
 
@@ -45,26 +41,19 @@ Web Designer & Developer | Web3 Builder — Dhaka, Bangladesh
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
----
-
 ## Featured Projects
 
-- **[AkatsukiLabs](https://github.com/mahi017fr/Builders2026)** — Managed Web3 creator marketplace: verified creators, campaigns, and on-chain USDC payouts · [Live site](https://akatsukilabs.net)
-- **[Mica AI](https://github.com/mahi017fr/Mica-ai-v01.1)** — AI assistant app with React, Firebase, Google AI, and wallet + payment integrations
-- **[RialoHUB](https://github.com/mahi017fr/RialoHUB)** — Community hub built for the Rialo ecosystem
-
----
+- **[AkatsukiLabs](https://github.com/mahi017fr/Builders2026)**: Managed Web3 creator marketplace with verified creators, campaigns, and on-chain USDC payouts. [Live site](https://akatsukilabs.net)
+- **[Mica AI](https://github.com/mahi017fr/Mica-ai-v01.1)**: AI assistant app with React, Firebase, Google AI, and wallet and payment integrations.
+- **[RialoHUB](https://github.com/mahi017fr/RialoHUB)**: Community hub built for the Rialo ecosystem.
 
 ## GitHub Stats
 
 ![GitHub Stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=mahi017fr&theme=tokyonight)
 ![Top Languages](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=mahi017fr&theme=tokyonight)
 
----
-
 ## Connect With Me
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio.mahii.xyz)
 [![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/HasibulHasanM2)
 [![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/Hasibulhasanmahi)
 [![AkatsukiLabs](https://img.shields.io/badge/AkatsukiLabs-6C5CE7?style=for-the-badge&logoColor=white)](https://akatsukilabs.net)
